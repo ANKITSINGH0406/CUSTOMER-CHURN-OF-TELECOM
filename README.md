@@ -208,48 +208,10 @@ The project includes an interactive Streamlit application that demonstrates cust
 - Cox Proportional Hazards-based risk score.
 - Customer retention risk interpretation.
 
-### Run Locally
-
-**1. Clone the repository**
+**Run the Streamlit application**
 
 ```bash
-git clone https://github.com/ANKITSINGH0406/CUSTOMER-CHURN-OF-TELECOM.git
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd CUSTOMER-CHURN-OF-TELECOM
-```
-
-**3. Create a virtual environment (recommended)**
-
-```bash
-python -m venv venv
-```
-
-Activate it:
-
-Windows:
-```bash
-venv\Scripts\activate
-```
-
-Mac/Linux:
-```bash
-source venv/bin/activate
-```
-
-**4. Install dependencies**
-
-```bash
-pip install -r requirements.txt
-```
-
-**5. Run the Streamlit application**
-
-```bash
-streamlit run app.py
+https://customer-churn-of-telecom-fpncogyzyvgrm2ydzpisej.streamlit.app/
 ```
 
 Make sure the required trained model files are present in the project directory before launching the application.
